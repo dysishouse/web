@@ -5,5 +5,8 @@
     "dev": "python3 scripts/serve.py",
     "start": "python3 scripts/serve.py",
     "update-about-images": "python3 scripts/generate-about-images.py"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
