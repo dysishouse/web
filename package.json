@@ -1,0 +1,9 @@
+{
+  "name": "dysis-house",
+  "private": true,
+  "scripts": {
+    "dev": "python3 scripts/serve.py",
+    "start": "python3 scripts/serve.py",
+    "update-about-images": "python3 scripts/generate-about-images.py"
+  }
+}
